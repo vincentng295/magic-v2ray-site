@@ -1,12 +1,12 @@
 {
-    "version": "v8.0.1",
-    "versionCode": 255,
-    "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-universal.apk",
+    "version": "v8.1",
+    "versionCode": 257,
+    "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-universal.apk",
     "arch": {
-        "armeabi-v7a": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-armeabi-v7a.apk",
-        "arm64-v8a": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-arm64-v8a.apk",
-        "x86": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-x86.apk",
-        "x86_64": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.0.1/magic_v2ray-v8.0.1-x86_64.apk"
+        "armeabi-v7a": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-armeabi-v7a.apk",
+        "arm64-v8a": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-arm64-v8a.apk",
+        "x86": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-x86.apk",
+        "x86_64": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v8.1/magic_v2ray-v8.1-x86_64.apk"
     },
-    "changelog": "https://raw.githubusercontent.com/vincentng295/Magic_V2Ray/tags/v8.0.1/CHANGELOG.md"
+    "changelog": "https://raw.githubusercontent.com/vincentng295/Magic_V2Ray/tags/v8.1/CHANGELOG.md"
 }
